@@ -1,0 +1,40 @@
+19:23:52 | ======================================================================
+19:23:52 | A2 + pairwise | backbone codebert | Task A | mode train
+19:23:52 |   pairwise=True  AST=False  semantic labels=False
+19:23:52 | ======================================================================
+19:23:52 |   split check passed: {'train': {'pairs': 1355, 'binary_examples': 2710}, 'validation': {'pairs': 296, 'binary_examples': 592}, 'test': {'pairs': 296, 'binary_examples': 592}}
+19:24:11 |   Head initialised from the Phase-4 head (head.pt); AST columns start at 0.
+19:24:11 |   Encoder: RobertaModel | layers at backbone.encoder.layer | 12 layers | unfrozen: the last 4 (layers 8-11)
+19:24:11 |     encoder.layer.0    7,087,872 params  frozen
+19:24:11 |     encoder.layer.1    7,087,872 params  frozen
+19:24:11 |     encoder.layer.2    7,087,872 params  frozen
+19:24:11 |     encoder.layer.3    7,087,872 params  frozen
+19:24:11 |     encoder.layer.4    7,087,872 params  frozen
+19:24:11 |     encoder.layer.5    7,087,872 params  frozen
+19:24:11 |     encoder.layer.6    7,087,872 params  frozen
+19:24:11 |     encoder.layer.7    7,087,872 params  frozen
+19:24:11 |     encoder.layer.8    7,087,872 params  TRAINABLE
+19:24:11 |     encoder.layer.9    7,087,872 params  TRAINABLE
+19:24:11 |     encoder.layer.10   7,087,872 params  TRAINABLE
+19:24:11 |     encoder.layer.11   7,087,872 params  TRAINABLE
+19:24:11 |   Trainable parameters: 28,745,217
+19:24:11 |   Frozen parameters   : 95,703,552
+19:24:11 |   Trainable blocks    : ['backbone.encoder.layer.10', 'backbone.encoder.layer.11', 'backbone.encoder.layer.8', 'backbone.encoder.layer.9', 'head']
+19:24:11 |   Verification passed: only the final layers + head are trainable; embeddings and earlier layers are frozen.
+19:24:17 |   pairwise training: 1355 training pairs, 8 pairs (16 sequences) per batch
+19:24:17 |   train     : 2710 examples
+19:24:17 |   validation: 592 examples
+19:24:17 |   test      : 592 examples
+19:24:17 |   170 batches/epoch x accumulation 2 | mixed precision: True | seed 42
+19:24:17 |   learning rates: unfrozen encoder layers=0.0, head=0.0
+19:24:55 |   epoch   1 | train loss 0.5306 | pair loss 0.4283 | val loss 0.6765 | val acc 0.6689 | val_pairwise_accuracy 0.9172 | 38s  <- best, checkpoint saved
+19:25:37 |   epoch   2 | train loss 0.5067 | pair loss 0.3418 | val loss 0.6061 | val acc 0.7128 | val_pairwise_accuracy 0.9307 | 40s  <- best, checkpoint saved
+19:26:24 |   epoch   3 | train loss 0.4320 | pair loss 0.2482 | val loss 0.5716 | val acc 0.7466 | val_pairwise_accuracy 0.9240 | 41s  <- best, checkpoint saved
+19:27:07 |   epoch   4 | train loss 0.4014 | pair loss 0.2297 | val loss 0.5126 | val acc 0.8041 | val_pairwise_accuracy 0.9341 | 40s  <- best, checkpoint saved
+19:27:49 |   epoch   5 | train loss 0.3633 | pair loss 0.1914 | val loss 0.4930 | val acc 0.7787 | val_pairwise_accuracy 0.9274 | 41s  <- best, checkpoint saved
+19:28:31 |   epoch   6 | train loss 0.3309 | pair loss 0.1728 | val loss 0.5082 | val acc 0.7973 | val_pairwise_accuracy 0.9341 | 40s
+19:29:12 |   epoch   7 | train loss 0.3195 | pair loss 0.1575 | val loss 0.5097 | val acc 0.8260 | val_pairwise_accuracy 0.9341 | 40s
+19:29:54 |   epoch   8 | train loss 0.2953 | pair loss 0.1421 | val loss 0.5251 | val acc 0.8125 | val_pairwise_accuracy 0.9307 | 40s
+19:29:55 |   Early stopping: no validation improvement for 3 epochs.
+19:29:56 |   Loaded best checkpoint from epoch 5 (val loss 0.4930).
+19:30:16 |   Saved: /content/drive/MyDrive/NeuralProject/EXTRA_outputs/metrics/taskA_codebert/A2_codebert_metrics.json

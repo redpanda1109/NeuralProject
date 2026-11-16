@@ -1,0 +1,43 @@
+22:00:30 | ======================================================================
+22:00:30 | A4 + pairwise + AST | backbone codet5_small | Task A | mode train
+22:00:30 |   pairwise=True  AST=True  semantic labels=False
+22:00:30 | ======================================================================
+22:00:30 |   split check passed: {'train': {'pairs': 1355, 'binary_examples': 2710}, 'validation': {'pairs': 296, 'binary_examples': 592}, 'test': {'pairs': 296, 'binary_examples': 592}}
+22:00:30 |   AST features: 44 per example, standardised with TRAIN statistics
+22:06:56 | ======================================================================
+22:06:56 | A4 + pairwise + AST | backbone codet5_small | Task A | mode train
+22:06:56 |   pairwise=True  AST=True  semantic labels=False
+22:06:56 | ======================================================================
+22:06:56 |   split check passed: {'train': {'pairs': 1355, 'binary_examples': 2710}, 'validation': {'pairs': 296, 'binary_examples': 592}, 'test': {'pairs': 296, 'binary_examples': 592}}
+22:06:56 |   AST features: 44 per example, standardised with TRAIN statistics
+22:07:09 |   Head initialised from the Phase-4 head (head.pt); AST columns start at 0.
+22:07:09 |   Encoder: T5EncoderModel | layers at backbone.encoder.block | 6 layers | unfrozen: the last 2 (layers 4-5)
+22:07:09 |     encoder.block.0    3,147,008 params  frozen
+22:07:09 |     encoder.block.1    3,146,752 params  frozen
+22:07:09 |     encoder.block.2    3,146,752 params  frozen
+22:07:09 |     encoder.block.3    3,146,752 params  frozen
+22:07:09 |     encoder.block.4    3,146,752 params  TRAINABLE
+22:07:09 |     encoder.block.5    3,146,752 params  TRAINABLE
+22:07:09 |     encoder.final_layer_norm      512 params  TRAINABLE (normalises the last layer's output)
+22:07:09 |   Trainable parameters: 6,575,937
+22:07:09 |   Frozen parameters   : 29,022,464
+22:07:09 |   Trainable blocks    : ['backbone.encoder.block.4', 'backbone.encoder.block.5', 'backbone.encoder.final_layer_norm', 'head']
+22:07:09 |   Verification passed: only the final layers + head are trainable; embeddings and earlier layers are frozen.
+22:07:15 |   pairwise training: 1355 training pairs, 8 pairs (16 sequences) per batch
+22:07:15 |   train     : 2710 examples
+22:07:15 |   validation: 592 examples
+22:07:15 |   test      : 592 examples
+22:07:15 |   170 batches/epoch x accumulation 2 | mixed precision: False | seed 42
+22:07:15 |   learning rates: unfrozen encoder layers=0.0, head=0.0, AST projection (new)=0.0
+22:08:00 |   epoch   1 | train loss 0.5279 | pair loss 0.4244 | val loss 0.6187 | val acc 0.7179 | val_pairwise_accuracy 0.9696 | 44s  <- best, checkpoint saved
+22:08:47 |   epoch   2 | train loss 0.4560 | pair loss 0.3187 | val loss 0.5798 | val acc 0.7551 | val_pairwise_accuracy 0.9628 | 47s  <- best, checkpoint saved
+22:09:39 |   epoch   3 | train loss 0.3969 | pair loss 0.2267 | val loss 0.4779 | val acc 0.7872 | val_pairwise_accuracy 0.9628 | 52s  <- best, checkpoint saved
+22:10:30 |   epoch   4 | train loss 0.3753 | pair loss 0.2136 | val loss 0.4357 | val acc 0.8277 | val_pairwise_accuracy 0.9696 | 50s  <- best, checkpoint saved
+22:11:21 |   epoch   5 | train loss 0.3610 | pair loss 0.1942 | val loss 0.4314 | val acc 0.8193 | val_pairwise_accuracy 0.9696 | 51s  <- best, checkpoint saved
+22:12:12 |   epoch   6 | train loss 0.3364 | pair loss 0.1704 | val loss 0.4183 | val acc 0.8294 | val_pairwise_accuracy 0.9764 | 51s  <- best, checkpoint saved
+22:13:03 |   epoch   7 | train loss 0.3243 | pair loss 0.1665 | val loss 0.4395 | val acc 0.8361 | val_pairwise_accuracy 0.9730 | 51s
+22:13:54 |   epoch   8 | train loss 0.3142 | pair loss 0.1562 | val loss 0.4055 | val acc 0.8345 | val_pairwise_accuracy 0.9730 | 50s  <- best, checkpoint saved
+22:14:45 |   epoch   9 | train loss 0.3079 | pair loss 0.1571 | val loss 0.4094 | val acc 0.8311 | val_pairwise_accuracy 0.9764 | 51s
+22:15:36 |   epoch  10 | train loss 0.3005 | pair loss 0.1483 | val loss 0.4128 | val acc 0.8378 | val_pairwise_accuracy 0.9730 | 51s
+22:15:36 |   Loaded best checkpoint from epoch 8 (val loss 0.4055).
+22:15:53 |   Saved: /content/drive/MyDrive/NeuralProject/EXTRA_outputs/metrics/taskA_codet5_small/A4_codet5_small_metrics.json

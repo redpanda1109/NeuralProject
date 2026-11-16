@@ -1,0 +1,43 @@
+23:23:49 | ======================================================================
+23:23:49 | B2 + semantic labels | backbone codebert | Task B | mode train
+23:23:49 |   pairwise=False  AST=False  semantic labels=True
+23:23:49 | ======================================================================
+23:23:49 |   split check passed: {'train': {'pairs': 1355, 'binary_examples': 2710, 'taskB_examples': 1355, 'taskB_categories': {'undefinedvariable': 400, 'import': 329, 'method': 322, 'parameter': 304}}, 'validation': {'pairs': 296, 'binary_examples': 592, 'taskB_examples': 296, 'taskB_categories': {'undefinedvariable': 92, 'method': 71, 'import': 68, 'parameter': 65}}, 'test': {'pairs': 296, 'binary_examples': 592, 'taskB_examples': 296, 'taskB_categories': {'undefinedvariable': 84, 'import': 79, 'method': 67, 'parameter': 66}}}
+23:23:57 |   Head initialised randomly (new Task B head).
+23:23:57 |   Encoder: RobertaModel | layers at backbone.encoder.layer | 12 layers | unfrozen: the last 4 (layers 8-11)
+23:23:57 |     encoder.layer.0    7,087,872 params  frozen
+23:23:57 |     encoder.layer.1    7,087,872 params  frozen
+23:23:57 |     encoder.layer.2    7,087,872 params  frozen
+23:23:57 |     encoder.layer.3    7,087,872 params  frozen
+23:23:57 |     encoder.layer.4    7,087,872 params  frozen
+23:23:57 |     encoder.layer.5    7,087,872 params  frozen
+23:23:57 |     encoder.layer.6    7,087,872 params  frozen
+23:23:57 |     encoder.layer.7    7,087,872 params  frozen
+23:23:57 |     encoder.layer.8    7,087,872 params  TRAINABLE
+23:23:57 |     encoder.layer.9    7,087,872 params  TRAINABLE
+23:23:57 |     encoder.layer.10   7,087,872 params  TRAINABLE
+23:23:57 |     encoder.layer.11   7,087,872 params  TRAINABLE
+23:23:57 |   Trainable parameters: 28,843,649
+23:23:57 |   Frozen parameters   : 95,703,552
+23:23:57 |   Trainable blocks    : ['backbone.encoder.layer.10', 'backbone.encoder.layer.11', 'backbone.encoder.layer.8', 'backbone.encoder.layer.9', 'head']
+23:23:57 |   Verification passed: only the final layers + head are trainable; embeddings and earlier layers are frozen.
+23:24:00 |   train     : 1355 examples
+23:24:00 |   validation: 296 examples
+23:24:00 |   test      : 296 examples
+23:24:00 |   85 batches/epoch x accumulation 2 | mixed precision: True | seed 42
+23:24:00 |   learning rates: unfrozen encoder layers=0.0, head=0.0
+23:24:20 |   epoch   1 | train loss 1.1178 | val loss 0.8003 | val acc 0.5980 | val_macro_f1 0.5448 | 19s  <- best, checkpoint saved
+23:24:41 |   epoch   2 | train loss 0.7988 | val loss 0.6745 | val acc 0.6622 | val_macro_f1 0.6097 | 19s  <- best, checkpoint saved
+23:25:08 |   epoch   3 | train loss 0.6356 | val loss 0.6723 | val acc 0.6959 | val_macro_f1 0.6408 | 20s  <- best, checkpoint saved
+23:25:35 |   epoch   4 | train loss 0.5366 | val loss 0.5263 | val acc 0.8209 | val_macro_f1 0.8241 | 21s  <- best, checkpoint saved
+23:26:04 |   epoch   5 | train loss 0.4010 | val loss 0.4883 | val acc 0.8176 | val_macro_f1 0.8259 | 21s  <- best, checkpoint saved
+23:26:30 |   epoch   6 | train loss 0.3016 | val loss 0.4457 | val acc 0.8446 | val_macro_f1 0.8474 | 22s  <- best, checkpoint saved
+23:26:55 |   epoch   7 | train loss 0.2077 | val loss 0.4578 | val acc 0.8547 | val_macro_f1 0.8550 | 23s
+23:27:20 |   epoch   8 | train loss 0.1812 | val loss 0.4345 | val acc 0.8649 | val_macro_f1 0.8654 | 22s  <- best, checkpoint saved
+23:27:44 |   epoch   9 | train loss 0.1299 | val loss 0.4347 | val acc 0.8581 | val_macro_f1 0.8615 | 22s
+23:28:11 |   epoch  10 | train loss 0.1319 | val loss 0.4419 | val acc 0.8581 | val_macro_f1 0.8587 | 22s
+23:28:36 |   epoch  11 | train loss 0.1270 | val loss 0.5309 | val acc 0.8514 | val_macro_f1 0.8543 | 22s
+23:29:00 |   epoch  12 | train loss 0.1034 | val loss 0.4964 | val acc 0.8615 | val_macro_f1 0.8618 | 22s
+23:29:01 |   Early stopping: no validation improvement for 4 epochs.
+23:29:01 |   Loaded best checkpoint from epoch 8 (val loss 0.4345).
+23:29:09 |   Saved: /content/drive/MyDrive/NeuralProject/EXTRA_outputs/metrics/taskB_codebert/B2_codebert_metrics.json

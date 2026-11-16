@@ -1,0 +1,70 @@
+  [ast] train: 500/2710 examples parsed
+  [ast] train: 1000/2710 examples parsed
+  [ast] train: 1500/2710 examples parsed
+  [ast] train: 2000/2710 examples parsed
+  [ast] train: 2500/2710 examples parsed
+  [ast] train: 2710/2710 examples parsed
+  [ast] validation: 500/592 examples parsed
+  [ast] validation: 592/592 examples parsed
+  [ast] test: 500/592 examples parsed
+  [ast] test: 592/592 examples parsed
+[ast] WARNING: only 48% of the 'python' examples contain a recognised identifier reference - the node-type mapping of this language may not match the installed grammar version (LANGUAGE_SPECS['python']).
+  [ast] train: valid cache (ast_features_train.csv)
+  [ast] validation: valid cache (ast_features_validation.csv)
+  [ast] test: valid cache (ast_features_test.csv)
+[ast] WARNING: only 48% of the 'python' examples contain a recognised identifier reference - the node-type mapping of this language may not match the installed grammar version (LANGUAGE_SPECS['python']).
+  [ast] train: valid cache (ast_features_train.csv)
+  [ast] validation: valid cache (ast_features_validation.csv)
+  [ast] test: valid cache (ast_features_test.csv)
+[ast] WARNING: only 48% of the 'python' examples contain a recognised identifier reference - the node-type mapping of this language may not match the installed grammar version (LANGUAGE_SPECS['python']).
+[ast] cache is outdated (changed: ['parser_versions']) - recomputing all splits
+  [ast] train: 500/2710 examples parsed
+  [ast] train: 1000/2710 examples parsed
+  [ast] train: 1500/2710 examples parsed
+  [ast] train: 2000/2710 examples parsed
+  [ast] train: 2500/2710 examples parsed
+  [ast] train: 2710/2710 examples parsed
+  [ast] validation: 500/592 examples parsed
+  [ast] validation: 592/592 examples parsed
+  [ast] test: 500/592 examples parsed
+  [ast] test: 592/592 examples parsed
+[ast] cache is outdated (changed: ['parser_versions']) - recomputing all splits
+  [ast] train: 500/2710 examples parsed
+  [ast] train: 1000/2710 examples parsed
+  [ast] train: 1500/2710 examples parsed
+  [ast] train: 2000/2710 examples parsed
+  [ast] train: 2500/2710 examples parsed
+  [ast] train: 2710/2710 examples parsed
+  [ast] validation: 500/592 examples parsed
+  [ast] validation: 592/592 examples parsed
+  [ast] test: 500/592 examples parsed
+  [ast] test: 592/592 examples parsed
+[ast] WARNING: only 48% of the 'python' examples contain a recognised identifier reference - the node-type mapping of this language may not match the installed grammar version (LANGUAGE_SPECS['python']).
+  [ast] train: valid cache (ast_features_train.csv)
+  [ast] validation: valid cache (ast_features_validation.csv)
+  [ast] test: valid cache (ast_features_test.csv)
+[ast] WARNING: only 48% of the 'python' examples contain a recognised identifier reference - the node-type mapping of this language may not match the installed grammar version (LANGUAGE_SPECS['python']).
+  [ast] train: valid cache (ast_features_train.csv)
+  [ast] validation: valid cache (ast_features_validation.csv)
+  [ast] test: valid cache (ast_features_test.csv)
+[ast] WARNING: only 48% of the 'python' examples contain a recognised identifier reference - the node-type mapping of this language may not match the installed grammar version (LANGUAGE_SPECS['python']).
+  [ast] train: valid cache (ast_features_train.csv)
+  [ast] validation: valid cache (ast_features_validation.csv)
+  [ast] test: valid cache (ast_features_test.csv)
+[ast] WARNING: only 48% of the 'python' examples contain a recognised identifier reference - the node-type mapping of this language may not match the installed grammar version (LANGUAGE_SPECS['python']).
+  [ast] train: valid cache (ast_features_train.csv)
+  [ast] validation: valid cache (ast_features_validation.csv)
+  [ast] test: valid cache (ast_features_test.csv)
+[ast] WARNING: only 48% of the 'python' examples contain a recognised identifier reference - the node-type mapping of this language may not match the installed grammar version (LANGUAGE_SPECS['python']).
+  [ast] train: valid cache (ast_features_train.csv)
+  [ast] validation: valid cache (ast_features_validation.csv)
+  [ast] test: valid cache (ast_features_test.csv)
+[ast] WARNING: only 48% of the 'python' examples contain a recognised identifier reference - the node-type mapping of this language may not match the installed grammar version (LANGUAGE_SPECS['python']).
+  [ast] train: valid cache (ast_features_train.csv)
+  [ast] validation: valid cache (ast_features_validation.csv)
+  [ast] test: valid cache (ast_features_test.csv)
+[ast] WARNING: only 48% of the 'python' examples contain a recognised identifier reference - the node-type mapping of this language may not match the installed grammar version (LANGUAGE_SPECS['python']).
+  [ast] train: valid cache (ast_features_train.csv)
+  [ast] validation: valid cache (ast_features_validation.csv)
+  [ast] test: valid cache (ast_features_test.csv)
+[ast] WARNING: only 48% of the 'python' examples contain a recognised identifier reference - the node-type mapping of this language may not match the installed grammar version (LANGUAGE_SPECS['python']).

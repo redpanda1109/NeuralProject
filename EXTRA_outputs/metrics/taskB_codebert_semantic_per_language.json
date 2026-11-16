@@ -1,0 +1,86 @@
+[
+  {
+    "language": "python",
+    "n_examples": 55,
+    "accuracy": 0.9454545454545454,
+    "macro_precision": 0.861111111111111,
+    "macro_recall": 0.84375,
+    "macro_f1": 0.8487394957983192,
+    "weighted_f1": 0.9431627196333078,
+    "ast_parse_success_rate": 0.9636363636363636,
+    "ast_parsed_rate": 1.0,
+    "reliable": true
+  },
+  {
+    "language": "typescript",
+    "n_examples": 57,
+    "accuracy": 0.8771929824561403,
+    "macro_precision": 0.8625,
+    "macro_recall": 0.8663690476190476,
+    "macro_f1": 0.855982905982906,
+    "weighted_f1": 0.8792022792022792,
+    "ast_parse_success_rate": 1.0,
+    "ast_parsed_rate": 1.0,
+    "reliable": true
+  },
+  {
+    "language": "go",
+    "n_examples": 42,
+    "accuracy": 0.8571428571428571,
+    "macro_precision": 0.8833333333333333,
+    "macro_recall": 0.8636363636363638,
+    "macro_f1": 0.8625409678041257,
+    "weighted_f1": 0.8559952996043221,
+    "ast_parse_success_rate": 0.8571428571428571,
+    "ast_parsed_rate": 1.0,
+    "reliable": true
+  },
+  {
+    "language": "rust",
+    "n_examples": 42,
+    "accuracy": 0.9047619047619048,
+    "macro_precision": 0.9285714285714286,
+    "macro_recall": 0.9198717948717949,
+    "macro_f1": 0.9147727272727273,
+    "weighted_f1": 0.9085497835497834,
+    "ast_parse_success_rate": 0.9285714285714286,
+    "ast_parsed_rate": 1.0,
+    "reliable": true
+  },
+  {
+    "language": "java",
+    "n_examples": 40,
+    "accuracy": 0.875,
+    "macro_precision": 0.8844155844155844,
+    "macro_recall": 0.8932005494505495,
+    "macro_f1": 0.884920634920635,
+    "weighted_f1": 0.8763888888888889,
+    "ast_parse_success_rate": 1.0,
+    "ast_parsed_rate": 1.0,
+    "reliable": true
+  },
+  {
+    "language": "csharp",
+    "n_examples": 38,
+    "accuracy": 0.9210526315789473,
+    "macro_precision": 0.8974358974358974,
+    "macro_recall": 0.9252136752136753,
+    "macro_f1": 0.8987499999999999,
+    "weighted_f1": 0.9230263157894738,
+    "ast_parse_success_rate": 1.0,
+    "ast_parsed_rate": 1.0,
+    "reliable": true
+  },
+  {
+    "language": "cpp",
+    "n_examples": 22,
+    "accuracy": 0.9545454545454546,
+    "macro_precision": 0.9642857142857143,
+    "macro_recall": 0.9642857142857143,
+    "macro_f1": 0.9615384615384616,
+    "weighted_f1": 0.9545454545454546,
+    "ast_parse_success_rate": 1.0,
+    "ast_parsed_rate": 1.0,
+    "reliable": false
+  }
+]

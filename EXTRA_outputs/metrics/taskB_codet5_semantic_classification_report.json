@@ -1,0 +1,494 @@
+{
+  "experiment": "B2",
+  "title": "B2 + semantic labels - CodeT5-small (last 2 layers)",
+  "backbone": "codet5_small",
+  "task": "B",
+  "split": "test",
+  "n_examples": 296,
+  "predictions_file": "/content/drive/MyDrive/NeuralProject/EXTRA_outputs/metrics/taskB_codet5_small/B2_codet5_small_predictions_test.csv",
+  "class_order": [
+    "undefinedvariable",
+    "import",
+    "method",
+    "parameter"
+  ],
+  "metrics": {
+    "accuracy": 0.8783783783783784,
+    "macro_precision": 0.8734938939473769,
+    "macro_recall": 0.8743377269496673,
+    "macro_f1": 0.8734776824166359,
+    "weighted_f1": 0.8771600452196382,
+    "per_class": {
+      "undefinedvariable": {
+        "precision": 0.8571428571428571,
+        "recall": 0.8571428571428571,
+        "f1": 0.8571428571428571,
+        "support": 84
+      },
+      "import": {
+        "precision": 0.9753086419753086,
+        "recall": 1.0,
+        "f1": 0.9875,
+        "support": 79
+      },
+      "method": {
+        "precision": 0.8064516129032258,
+        "recall": 0.746268656716418,
+        "f1": 0.7751937984496124,
+        "support": 67
+      },
+      "parameter": {
+        "precision": 0.855072463768116,
+        "recall": 0.8939393939393939,
+        "f1": 0.8740740740740741,
+        "support": 66
+      }
+    },
+    "macro_f1_ci_low": 0.8360099348313867,
+    "macro_f1_ci_high": 0.9105274790599144,
+    "confusion_matrix": [
+      [
+        72,
+        1,
+        7,
+        4
+      ],
+      [
+        0,
+        79,
+        0,
+        0
+      ],
+      [
+        10,
+        1,
+        50,
+        6
+      ],
+      [
+        2,
+        0,
+        5,
+        59
+      ]
+    ]
+  },
+  "classification_report": {
+    "undefinedvariable": {
+      "precision": 0.8571428571428571,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.8571428571428571,
+      "support": 84.0
+    },
+    "import": {
+      "precision": 0.9753086419753086,
+      "recall": 1.0,
+      "f1-score": 0.9875,
+      "support": 79.0
+    },
+    "method": {
+      "precision": 0.8064516129032258,
+      "recall": 0.746268656716418,
+      "f1-score": 0.7751937984496124,
+      "support": 67.0
+    },
+    "parameter": {
+      "precision": 0.855072463768116,
+      "recall": 0.8939393939393939,
+      "f1-score": 0.8740740740740741,
+      "support": 66.0
+    },
+    "accuracy": 0.8783783783783784,
+    "macro avg": {
+      "precision": 0.8734938939473769,
+      "recall": 0.8743377269496673,
+      "f1-score": 0.8734776824166359,
+      "support": 296.0
+    },
+    "weighted avg": {
+      "precision": 0.8767446736123687,
+      "recall": 0.8783783783783784,
+      "f1-score": 0.8771600452196382,
+      "support": 296.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "undefinedvariable",
+      "import",
+      "method",
+      "parameter"
+    ],
+    "rows_true_columns_predicted": [
+      [
+        72,
+        1,
+        7,
+        4
+      ],
+      [
+        0,
+        79,
+        0,
+        0
+      ],
+      [
+        10,
+        1,
+        50,
+        6
+      ],
+      [
+        2,
+        0,
+        5,
+        59
+      ]
+    ]
+  },
+  "per_language": [
+    {
+      "language": "python",
+      "n_examples": 55,
+      "accuracy": 0.9454545454545454,
+      "macro_precision": 0.8854166666666666,
+      "macro_recall": 0.8854166666666666,
+      "macro_f1": 0.8854166666666666,
+      "weighted_f1": 0.9454545454545454,
+      "ast_parse_success_rate": 0.9636363636363636,
+      "ast_parsed_rate": 1.0,
+      "reliable": true
+    },
+    {
+      "language": "typescript",
+      "n_examples": 57,
+      "accuracy": 0.7719298245614035,
+      "macro_precision": 0.7433035714285714,
+      "macro_recall": 0.7726190476190476,
+      "macro_f1": 0.7282851557045105,
+      "weighted_f1": 0.756666838160896,
+      "ast_parse_success_rate": 1.0,
+      "ast_parsed_rate": 1.0,
+      "reliable": true
+    },
+    {
+      "language": "go",
+      "n_examples": 42,
+      "accuracy": 0.8333333333333334,
+      "macro_precision": 0.8507936507936508,
+      "macro_recall": 0.8409090909090908,
+      "macro_f1": 0.8404761904761904,
+      "weighted_f1": 0.8328798185941043,
+      "ast_parse_success_rate": 0.8571428571428571,
+      "ast_parsed_rate": 1.0,
+      "reliable": true
+    },
+    {
+      "language": "rust",
+      "n_examples": 42,
+      "accuracy": 0.9761904761904762,
+      "macro_precision": 0.9772727272727273,
+      "macro_recall": 0.9807692307692308,
+      "macro_f1": 0.9780952380952381,
+      "weighted_f1": 0.9762811791383219,
+      "ast_parse_success_rate": 0.9285714285714286,
+      "ast_parsed_rate": 1.0,
+      "reliable": true
+    },
+    {
+      "language": "java",
+      "n_examples": 40,
+      "accuracy": 0.9,
+      "macro_precision": 0.9111111111111111,
+      "macro_recall": 0.9124313186813188,
+      "macro_f1": 0.9091869506423259,
+      "weighted_f1": 0.9014156524678837,
+      "ast_parse_success_rate": 1.0,
+      "ast_parsed_rate": 1.0,
+      "reliable": true
+    },
+    {
+      "language": "csharp",
+      "n_examples": 38,
+      "accuracy": 0.868421052631579,
+      "macro_precision": 0.8408882783882783,
+      "macro_recall": 0.8782051282051282,
+      "macro_f1": 0.8475,
+      "weighted_f1": 0.8660526315789473,
+      "ast_parse_success_rate": 1.0,
+      "ast_parsed_rate": 1.0,
+      "reliable": true
+    },
+    {
+      "language": "cpp",
+      "n_examples": 22,
+      "accuracy": 0.8636363636363636,
+      "macro_precision": 0.880952380952381,
+      "macro_recall": 0.886904761904762,
+      "macro_f1": 0.8814102564102565,
+      "weighted_f1": 0.8601398601398601,
+      "ast_parse_success_rate": 1.0,
+      "ast_parsed_rate": 1.0,
+      "reliable": false
+    }
+  ],
+  "per_language_per_class": [
+    {
+      "language": "python",
+      "category": "undefinedvariable",
+      "precision": 0.9166666666666666,
+      "recall": 0.9166666666666666,
+      "f1": 0.9166666666666666,
+      "support": 12,
+      "reliable": true
+    },
+    {
+      "language": "python",
+      "category": "import",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 31,
+      "reliable": true
+    },
+    {
+      "language": "python",
+      "category": "method",
+      "precision": 0.875,
+      "recall": 0.875,
+      "f1": 0.875,
+      "support": 8,
+      "reliable": false
+    },
+    {
+      "language": "python",
+      "category": "parameter",
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75,
+      "support": 4,
+      "reliable": false
+    },
+    {
+      "language": "typescript",
+      "category": "undefinedvariable",
+      "precision": 0.6875,
+      "recall": 0.7333333333333333,
+      "f1": 0.7096774193548387,
+      "support": 15,
+      "reliable": true
+    },
+    {
+      "language": "typescript",
+      "category": "import",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20,
+      "reliable": true
+    },
+    {
+      "language": "typescript",
+      "category": "method",
+      "precision": 0.7142857142857143,
+      "recall": 0.35714285714285715,
+      "f1": 0.47619047619047616,
+      "support": 14,
+      "reliable": true
+    },
+    {
+      "language": "typescript",
+      "category": "parameter",
+      "precision": 0.5714285714285714,
+      "recall": 1.0,
+      "f1": 0.7272727272727273,
+      "support": 8,
+      "reliable": false
+    },
+    {
+      "language": "go",
+      "category": "undefinedvariable",
+      "precision": 0.8,
+      "recall": 0.7272727272727273,
+      "f1": 0.7619047619047619,
+      "support": 11,
+      "reliable": true
+    },
+    {
+      "language": "go",
+      "category": "import",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 9,
+      "reliable": false
+    },
+    {
+      "language": "go",
+      "category": "method",
+      "precision": 0.7142857142857143,
+      "recall": 0.9090909090909091,
+      "f1": 0.8,
+      "support": 11,
+      "reliable": true
+    },
+    {
+      "language": "go",
+      "category": "parameter",
+      "precision": 0.8888888888888888,
+      "recall": 0.7272727272727273,
+      "f1": 0.8,
+      "support": 11,
+      "reliable": true
+    },
+    {
+      "language": "rust",
+      "category": "undefinedvariable",
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1": 0.96,
+      "support": 13,
+      "reliable": true
+    },
+    {
+      "language": "rust",
+      "category": "import",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 7,
+      "reliable": false
+    },
+    {
+      "language": "rust",
+      "category": "method",
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "f1": 0.9523809523809523,
+      "support": 10,
+      "reliable": true
+    },
+    {
+      "language": "rust",
+      "category": "parameter",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 12,
+      "reliable": true
+    },
+    {
+      "language": "java",
+      "category": "undefinedvariable",
+      "precision": 0.8666666666666667,
+      "recall": 0.9285714285714286,
+      "f1": 0.896551724137931,
+      "support": 14,
+      "reliable": true
+    },
+    {
+      "language": "java",
+      "category": "import",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5,
+      "reliable": false
+    },
+    {
+      "language": "java",
+      "category": "method",
+      "precision": 0.7777777777777778,
+      "recall": 0.875,
+      "f1": 0.8235294117647058,
+      "support": 8,
+      "reliable": false
+    },
+    {
+      "language": "java",
+      "category": "parameter",
+      "precision": 1.0,
+      "recall": 0.8461538461538461,
+      "f1": 0.9166666666666666,
+      "support": 13,
+      "reliable": true
+    },
+    {
+      "language": "csharp",
+      "category": "undefinedvariable",
+      "precision": 0.9166666666666666,
+      "recall": 0.8461538461538461,
+      "f1": 0.88,
+      "support": 13,
+      "reliable": true
+    },
+    {
+      "language": "csharp",
+      "category": "import",
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8,
+      "support": 4,
+      "reliable": false
+    },
+    {
+      "language": "csharp",
+      "category": "method",
+      "precision": 0.8571428571428571,
+      "recall": 0.6666666666666666,
+      "f1": 0.75,
+      "support": 9,
+      "reliable": false
+    },
+    {
+      "language": "csharp",
+      "category": "parameter",
+      "precision": 0.9230769230769231,
+      "recall": 1.0,
+      "f1": 0.96,
+      "support": 12,
+      "reliable": true
+    },
+    {
+      "language": "cpp",
+      "category": "undefinedvariable",
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1": 0.9230769230769231,
+      "support": 6,
+      "reliable": false
+    },
+    {
+      "language": "cpp",
+      "category": "import",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 3,
+      "reliable": false
+    },
+    {
+      "language": "cpp",
+      "category": "method",
+      "precision": 0.8333333333333334,
+      "recall": 0.7142857142857143,
+      "f1": 0.7692307692307693,
+      "support": 7,
+      "reliable": false
+    },
+    {
+      "language": "cpp",
+      "category": "parameter",
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1": 0.8333333333333334,
+      "support": 6,
+      "reliable": false
+    }
+  ],
+  "reliability_thresholds": {
+    "min_language_examples": 30,
+    "min_class_support": 10
+  },
+  "ast_parse_rates": "from the current AST cache"
+}

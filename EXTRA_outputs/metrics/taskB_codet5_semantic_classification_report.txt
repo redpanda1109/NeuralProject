@@ -1,0 +1,71 @@
+B2 + semantic labels - CodeT5-small (last 2 layers) | backbone codet5_small | Task B | experiment B2
+Held-out TEST split: 296 examples (hallucinated completions only; 4 categories in a fixed order)
+Predictions: /content/drive/MyDrive/NeuralProject/EXTRA_outputs/metrics/taskB_codet5_small/B2_codet5_small_predictions_test.csv
+
+                   precision    recall  f1-score   support
+
+undefinedvariable     0.8571    0.8571    0.8571        84
+           import     0.9753    1.0000    0.9875        79
+           method     0.8065    0.7463    0.7752        67
+        parameter     0.8551    0.8939    0.8741        66
+
+         accuracy                         0.8784       296
+        macro avg     0.8735    0.8743    0.8735       296
+     weighted avg     0.8767    0.8784    0.8772       296
+
+accuracy                   0.8784
+macro_precision            0.8735
+macro_recall               0.8743
+macro_f1                   0.8735
+weighted_f1                0.8772
+macro_f1_ci_low            0.8360
+macro_f1_ci_high           0.9105
+
+Confusion matrix (rows = true, columns = predicted):
+                        pred undefinedvariable  pred import  pred method  pred parameter
+true undefinedvariable                      72            1            7               4
+true import                                  0           79            0               0
+true method                                 10            1           50               6
+true parameter                               2            0            5              59
+
+Per language (results with fewer than 30 test examples are flagged reliable=False and are NOT conclusive):
+  language  n_examples  accuracy  macro_precision  macro_recall  macro_f1  weighted_f1  ast_parse_success_rate  ast_parsed_rate  reliable
+    python          55    0.9455           0.8854        0.8854    0.8854       0.9455                  0.9636           1.0000      True
+typescript          57    0.7719           0.7433        0.7726    0.7283       0.7567                  1.0000           1.0000      True
+        go          42    0.8333           0.8508        0.8409    0.8405       0.8329                  0.8571           1.0000      True
+      rust          42    0.9762           0.9773        0.9808    0.9781       0.9763                  0.9286           1.0000      True
+      java          40    0.9000           0.9111        0.9124    0.9092       0.9014                  1.0000           1.0000      True
+    csharp          38    0.8684           0.8409        0.8782    0.8475       0.8661                  1.0000           1.0000      True
+       cpp          22    0.8636           0.8810        0.8869    0.8814       0.8601                  1.0000           1.0000     False
+Not conclusive (too few examples): ['cpp']
+
+Per language and class (support < 10 -> reliable=False):
+  language          category  precision  recall     f1  support  reliable
+    python undefinedvariable     0.9167  0.9167 0.9167       12      True
+    python            import     1.0000  1.0000 1.0000       31      True
+    python            method     0.8750  0.8750 0.8750        8     False
+    python         parameter     0.7500  0.7500 0.7500        4     False
+typescript undefinedvariable     0.6875  0.7333 0.7097       15      True
+typescript            import     1.0000  1.0000 1.0000       20      True
+typescript            method     0.7143  0.3571 0.4762       14      True
+typescript         parameter     0.5714  1.0000 0.7273        8     False
+        go undefinedvariable     0.8000  0.7273 0.7619       11      True
+        go            import     1.0000  1.0000 1.0000        9     False
+        go            method     0.7143  0.9091 0.8000       11      True
+        go         parameter     0.8889  0.7273 0.8000       11      True
+      rust undefinedvariable     1.0000  0.9231 0.9600       13      True
+      rust            import     1.0000  1.0000 1.0000        7     False
+      rust            method     0.9091  1.0000 0.9524       10      True
+      rust         parameter     1.0000  1.0000 1.0000       12      True
+      java undefinedvariable     0.8667  0.9286 0.8966       14      True
+      java            import     1.0000  1.0000 1.0000        5     False
+      java            method     0.7778  0.8750 0.8235        8     False
+      java         parameter     1.0000  0.8462 0.9167       13      True
+    csharp undefinedvariable     0.9167  0.8462 0.8800       13      True
+    csharp            import     0.6667  1.0000 0.8000        4     False
+    csharp            method     0.8571  0.6667 0.7500        9     False
+    csharp         parameter     0.9231  1.0000 0.9600       12      True
+       cpp undefinedvariable     0.8571  1.0000 0.9231        6     False
+       cpp            import     1.0000  1.0000 1.0000        3     False
+       cpp            method     0.8333  0.7143 0.7692        7     False
+       cpp         parameter     0.8333  0.8333 0.8333        6     False

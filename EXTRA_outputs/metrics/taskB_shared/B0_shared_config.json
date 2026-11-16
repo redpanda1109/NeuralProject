@@ -1,0 +1,11 @@
+{
+  "experiment": "B0",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "descriptions": {
+    "undefinedvariable": "References an identifier or variable that has not been defined in the available code context.",
+    "import": "References a nonexistent or unavailable module, package, or library.",
+    "method": "Calls a nonexistent or unavailable method or function.",
+    "parameter": "Supplies invalid, unsupported, or nonexistent function arguments."
+  },
+  "training": "none (zero-shot)"
+}

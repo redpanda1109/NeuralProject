@@ -1,0 +1,119 @@
+2026-11-15 19:01:36 | ERROR in A2 / codet5_small / mode train
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/NeuralProject/Extra Updates/run_ablations.py", line 168, in run_many
+    run_experiment(exp_id, backbone, mode=mode, force=force)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/NeuralProject/Extra Updates/extended_models.py", line 943, in run_experiment
+    tokenizer, model = build_extended_model(backbone, spec, cfg, label_embeddings, logger)
+                       ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/NeuralProject/Extra Updates/extended_models.py", line 402, in build_extended_model
+    tokenizer, encoder = load_tokenizer_and_encoder(backbone)
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/content/drive/MyDrive/NeuralProject/src/pretrained_models.py", line 72, in load_tokenizer_and_encoder
+    tokenizer = AutoTokenizer.from_pretrained(name)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/auto/tokenization_auto.py", line 892, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/tokenization_utils_base.py", line 1768, in from_pretrained
+    return cls._from_pretrained(
+           ~~~~~~~~~~~~~~~~~~~~^
+        resolved_vocab_files,
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/tokenization_utils_base.py", line 1962, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/roberta/tokenization_roberta.py", line 157, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        errors=errors,
+        ^^^^^^^^^^^^^^
+    ...<9 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/tokenization_utils_tokenizers.py", line 504, in __init__
+    self.add_tokens(tokens)
+    ~~~~~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/tokenization_utils_base.py", line 1275, in add_tokens
+    return self._add_tokens(new_tokens, special_tokens=special_tokens)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/tokenization_utils_tokenizers.py", line 835, in _add_tokens
+    return self._tokenizer.add_tokens(new_tokens)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: Input must be a List[Union[str, AddedToken]]
+
+2026-11-15 21:47:03 | ERROR in A3 / codebert / mode train
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/NeuralProject/Extra Updates/run_ablations.py", line 168, in run_many
+    run_experiment(exp_id, backbone, mode=mode, force=force)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/NeuralProject/Extra Updates/extended_models.py", line 937, in run_experiment
+    ast_matrices = get_task_ast_matrices(task, data, logger) if spec["ast"] else None
+                   ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/NeuralProject/Extra Updates/extended_models.py", line 263, in get_task_ast_matrices
+    tables = ast_features.get_ast_features(binary, EXTRA_DIRS["features"], force=force, log_file=AST_LOG)
+  File "/content/drive/MyDrive/NeuralProject/Extra Updates/ast_features.py", line 1044, in get_ast_features
+    _check_parsers_work(stats, log_file)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/NeuralProject/Extra Updates/ast_features.py", line 1101, in _check_parsers_work
+    raise RuntimeError("No Tree-sitter grammar could be loaded. Install them with:\n  pip install -q tree-sitter "
+                       + " ".join(spec["package"] for spec in LANGUAGE_SPECS.values())
+                       + "\nDetails: " + str(_PARSER_ERRORS))
+RuntimeError: No Tree-sitter grammar could be loaded. Install them with:
+  pip install -q tree-sitter tree-sitter-python tree-sitter-typescript tree-sitter-go tree-sitter-rust tree-sitter-java tree-sitter-c-sharp tree-sitter-cpp
+Details: {'python': "ModuleNotFoundError: No module named 'tree_sitter'", 'typescript': "ModuleNotFoundError: No module named 'tree_sitter'", 'csharp': "ModuleNotFoundError: No module named 'tree_sitter'", 'go': "ModuleNotFoundError: No module named 'tree_sitter'", 'rust': "ModuleNotFoundError: No module named 'tree_sitter'", 'cpp': "ModuleNotFoundError: No module named 'tree_sitter'", 'java': "ModuleNotFoundError: No module named 'tree_sitter'"}
+
+2026-11-15 22:00:37 | ERROR in A4 / codet5_small / mode train
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/NeuralProject/Extra Updates/run_ablations.py", line 168, in run_many
+    run_experiment(exp_id, backbone, mode=mode, force=force)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/NeuralProject/Extra Updates/extended_models.py", line 943, in run_experiment
+    tokenizer, model = build_extended_model(backbone, spec, cfg, label_embeddings, logger)
+                       ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/NeuralProject/Extra Updates/extended_models.py", line 402, in build_extended_model
+    tokenizer, encoder = load_tokenizer_and_encoder(backbone)
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/content/drive/MyDrive/NeuralProject/src/pretrained_models.py", line 72, in load_tokenizer_and_encoder
+    tokenizer = AutoTokenizer.from_pretrained(name)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/auto/tokenization_auto.py", line 892, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/tokenization_utils_base.py", line 1768, in from_pretrained
+    return cls._from_pretrained(
+           ~~~~~~~~~~~~~~~~~~~~^
+        resolved_vocab_files,
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/tokenization_utils_base.py", line 1962, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/roberta/tokenization_roberta.py", line 157, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        errors=errors,
+        ^^^^^^^^^^^^^^
+    ...<9 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/tokenization_utils_tokenizers.py", line 504, in __init__
+    self.add_tokens(tokens)
+    ~~~~~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/tokenization_utils_base.py", line 1275, in add_tokens
+    return self._add_tokens(new_tokens, special_tokens=special_tokens)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/tokenization_utils_tokenizers.py", line 835, in _add_tokens
+    return self._tokenizer.add_tokens(new_tokens)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: Input must be a List[Union[str, AddedToken]]
+

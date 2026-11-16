@@ -1,0 +1,71 @@
+backbone,variant,reference,comparison,language,A1_f1,A2_f1,delta,n_examples,reliable,A3_f1,A4_f1
+codet5_small,A2,A1,effect of pairwise learning,python,0.7547169811320755,0.7115384615384616,-0.04317851959361396,110,True,,
+codet5_small,A2,A1,effect of pairwise learning,typescript,0.7333333333333333,0.7008547008547008,-0.032478632478632474,114,True,,
+codet5_small,A2,A1,effect of pairwise learning,go,0.759493670886076,0.7073170731707317,-0.05217659771534433,84,True,,
+codet5_small,A2,A1,effect of pairwise learning,rust,0.8055555555555556,0.821917808219178,0.016362252663622456,84,True,,
+codet5_small,A2,A1,effect of pairwise learning,java,0.7894736842105263,0.7894736842105263,0.0,80,True,,
+codet5_small,A2,A1,effect of pairwise learning,csharp,0.9230769230769232,0.8461538461538461,-0.0769230769230771,76,True,,
+codet5_small,A2,A1,effect of pairwise learning,cpp,0.8627450980392157,0.84,-0.02274509803921576,44,True,,
+codet5_small,A3,A1,effect of AST features,python,0.7547169811320755,,-0.009262435677530045,110,True,0.7454545454545455,
+codet5_small,A3,A1,effect of AST features,typescript,0.7333333333333333,,0.04086021505376347,114,True,0.7741935483870968,
+codet5_small,A3,A1,effect of AST features,go,0.759493670886076,,-0.04344428817002666,84,True,0.7160493827160493,
+codet5_small,A3,A1,effect of AST features,rust,0.8055555555555556,,-0.10858585858585856,84,True,0.696969696969697,
+codet5_small,A3,A1,effect of AST features,java,0.7894736842105263,,0.03244412400865171,80,True,0.821917808219178,
+codet5_small,A3,A1,effect of AST features,csharp,0.9230769230769232,,-0.013986013986014068,76,True,0.9090909090909092,
+codet5_small,A3,A1,effect of AST features,cpp,0.8627450980392157,,-0.02274509803921576,44,True,0.84,
+codet5_small,A4,A1,pairwise + AST vs baseline,python,0.7547169811320755,,-0.029226785053644178,110,True,,0.7254901960784313
+codet5_small,A4,A1,pairwise + AST vs baseline,typescript,0.7333333333333333,,0.020765027322404372,114,True,,0.7540983606557377
+codet5_small,A4,A1,pairwise + AST vs baseline,go,0.759493670886076,,-0.04344428817002666,84,True,,0.7160493827160493
+codet5_small,A4,A1,pairwise + AST vs baseline,rust,0.8055555555555556,,-0.08913764510779443,84,True,,0.7164179104477612
+codet5_small,A4,A1,pairwise + AST vs baseline,java,0.7894736842105263,,0.03244412400865171,80,True,,0.821917808219178
+codet5_small,A4,A1,pairwise + AST vs baseline,csharp,0.9230769230769232,,0.026923076923076716,76,True,,0.95
+codet5_small,A4,A1,pairwise + AST vs baseline,cpp,0.8627450980392157,,-0.046418567426970814,44,True,,0.8163265306122449
+codet5_small,A4,A2,adding AST to pairwise learning,python,,0.7115384615384616,0.013951734539969785,110,True,,0.7254901960784313
+codet5_small,A4,A2,adding AST to pairwise learning,typescript,,0.7008547008547008,0.05324365980103685,114,True,,0.7540983606557377
+codet5_small,A4,A2,adding AST to pairwise learning,go,,0.7073170731707317,0.008732309545317674,84,True,,0.7160493827160493
+codet5_small,A4,A2,adding AST to pairwise learning,rust,,0.821917808219178,-0.10549989777141688,84,True,,0.7164179104477612
+codet5_small,A4,A2,adding AST to pairwise learning,java,,0.7894736842105263,0.03244412400865171,80,True,,0.821917808219178
+codet5_small,A4,A2,adding AST to pairwise learning,csharp,,0.8461538461538461,0.10384615384615381,76,True,,0.95
+codet5_small,A4,A2,adding AST to pairwise learning,cpp,,0.84,-0.023673469387755053,44,True,,0.8163265306122449
+codet5_small,A4,A3,adding pairwise learning to AST,python,,,-0.019964349376114132,110,True,0.7454545454545455,0.7254901960784313
+codet5_small,A4,A3,adding pairwise learning to AST,typescript,,,-0.0200951877313591,114,True,0.7741935483870968,0.7540983606557377
+codet5_small,A4,A3,adding pairwise learning to AST,go,,,0.0,84,True,0.7160493827160493,0.7160493827160493
+codet5_small,A4,A3,adding pairwise learning to AST,rust,,,0.019448213478064136,84,True,0.696969696969697,0.7164179104477612
+codet5_small,A4,A3,adding pairwise learning to AST,java,,,0.0,80,True,0.821917808219178,0.821917808219178
+codet5_small,A4,A3,adding pairwise learning to AST,csharp,,,0.040909090909090784,76,True,0.9090909090909092,0.95
+codet5_small,A4,A3,adding pairwise learning to AST,cpp,,,-0.023673469387755053,44,True,0.84,0.8163265306122449
+codebert,A2,A1,effect of pairwise learning,python,0.6862745098039216,0.7428571428571429,0.05658263305322131,110,True,,
+codebert,A2,A1,effect of pairwise learning,typescript,0.7192982456140351,0.75,0.030701754385964897,114,True,,
+codebert,A2,A1,effect of pairwise learning,go,0.7605633802816901,0.6875,-0.07306338028169013,84,True,,
+codebert,A2,A1,effect of pairwise learning,rust,0.75,0.7012987012987013,-0.04870129870129869,84,True,,
+codebert,A2,A1,effect of pairwise learning,java,0.7945205479452054,0.8285714285714286,0.03405088062622319,80,True,,
+codebert,A2,A1,effect of pairwise learning,csharp,0.9113924050632912,0.9090909090909092,-0.0023014959723820505,76,True,,
+codebert,A2,A1,effect of pairwise learning,cpp,0.7692307692307693,0.7346938775510204,-0.03453689167974883,44,True,,
+codebert,A3,A1,effect of AST features,python,0.6862745098039216,,0.022058823529411797,110,True,0.7083333333333334,
+codebert,A3,A1,effect of AST features,typescript,0.7192982456140351,,0.041763701288619726,114,True,0.7610619469026548,
+codebert,A3,A1,effect of AST features,go,0.7605633802816901,,-0.044145469833928974,84,True,0.7164179104477612,
+codebert,A3,A1,effect of AST features,rust,0.75,,-0.0071428571428571175,84,True,0.7428571428571429,
+codebert,A3,A1,effect of AST features,java,0.7945205479452054,,0.029008863819500408,80,True,0.8235294117647058,
+codebert,A3,A1,effect of AST features,csharp,0.9113924050632912,,-0.03468007629616798,76,True,0.8767123287671232,
+codebert,A3,A1,effect of AST features,cpp,0.7692307692307693,,-0.03453689167974883,44,True,0.7346938775510204,
+codebert,A4,A1,pairwise + AST vs baseline,python,0.6862745098039216,,0.06138904159794756,110,True,,0.7476635514018691
+codebert,A4,A1,pairwise + AST vs baseline,typescript,0.7192982456140351,,0.08398044291055506,114,True,,0.8032786885245902
+codebert,A4,A1,pairwise + AST vs baseline,go,0.7605633802816901,,-0.017706237424547244,84,True,,0.7428571428571429
+codebert,A4,A1,pairwise + AST vs baseline,rust,0.75,,0.0,84,True,,0.75
+codebert,A4,A1,pairwise + AST vs baseline,java,0.7945205479452054,,0.047584715212689255,80,True,,0.8421052631578947
+codebert,A4,A1,pairwise + AST vs baseline,csharp,0.9113924050632912,,0.011684518013632017,76,True,,0.9230769230769232
+codebert,A4,A1,pairwise + AST vs baseline,cpp,0.7692307692307693,,0.015082956259426794,44,True,,0.7843137254901961
+codebert,A4,A2,adding AST to pairwise learning,python,,0.7428571428571429,0.004806408544726248,110,True,,0.7476635514018691
+codebert,A4,A2,adding AST to pairwise learning,typescript,,0.75,0.05327868852459017,114,True,,0.8032786885245902
+codebert,A4,A2,adding AST to pairwise learning,go,,0.6875,0.05535714285714288,84,True,,0.7428571428571429
+codebert,A4,A2,adding AST to pairwise learning,rust,,0.7012987012987013,0.04870129870129869,84,True,,0.75
+codebert,A4,A2,adding AST to pairwise learning,java,,0.8285714285714286,0.013533834586466065,80,True,,0.8421052631578947
+codebert,A4,A2,adding AST to pairwise learning,csharp,,0.9090909090909092,0.013986013986014068,76,True,,0.9230769230769232
+codebert,A4,A2,adding AST to pairwise learning,cpp,,0.7346938775510204,0.04961984793917562,44,True,,0.7843137254901961
+codebert,A4,A3,adding pairwise learning to AST,python,,,0.03933021806853576,110,True,0.7083333333333334,0.7476635514018691
+codebert,A4,A3,adding pairwise learning to AST,typescript,,,0.04221674162193534,114,True,0.7610619469026548,0.8032786885245902
+codebert,A4,A3,adding pairwise learning to AST,go,,,0.02643923240938173,84,True,0.7164179104477612,0.7428571428571429
+codebert,A4,A3,adding pairwise learning to AST,rust,,,0.0071428571428571175,84,True,0.7428571428571429,0.75
+codebert,A4,A3,adding pairwise learning to AST,java,,,0.018575851393188847,80,True,0.8235294117647058,0.8421052631578947
+codebert,A4,A3,adding pairwise learning to AST,csharp,,,0.0463645943098,76,True,0.8767123287671232,0.9230769230769232
+codebert,A4,A3,adding pairwise learning to AST,cpp,,,0.04961984793917562,44,True,0.7346938775510204,0.7843137254901961

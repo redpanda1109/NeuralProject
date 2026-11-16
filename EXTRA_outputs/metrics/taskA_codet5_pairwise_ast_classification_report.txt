@@ -1,0 +1,40 @@
+A4 + pairwise + AST - CodeT5-small (last 2 layers) | backbone codet5_small | Task A | experiment A4
+Held-out TEST split: 592 examples (positive class = 1 = hallucinated; threshold 0.5 on the probability)
+Predictions: /content/drive/MyDrive/NeuralProject/EXTRA_outputs/metrics/taskA_codet5_small/A4_codet5_small_predictions_test.csv
+
+              precision    recall  f1-score   support
+
+     correct     0.7707    0.8176    0.7934       296
+hallucinated     0.8058    0.7568    0.7805       296
+
+    accuracy                         0.7872       592
+   macro avg     0.7882    0.7872    0.7870       592
+weighted avg     0.7882    0.7872    0.7870       592
+
+accuracy                   0.7872
+precision                  0.8058
+recall                     0.7568
+f1                         0.7805
+macro_f1                   0.7870
+weighted_f1                0.7870
+roc_auc                    0.8788
+pr_auc                     0.8427
+pairwise_accuracy          0.9561
+pairwise_accuracy_logits   0.9561
+f1_ci_low                  0.7482
+f1_ci_high                 0.8111
+
+Confusion matrix (rows = true, columns = predicted):
+                   pred correct  pred hallucinated
+true correct                242                 54
+true hallucinated            72                224
+
+Per language (results with fewer than 30 test examples are flagged reliable=False and are NOT conclusive):
+  language  n_examples  n_pairs  accuracy  precision  recall     f1  macro_f1  weighted_f1  roc_auc  pr_auc  pairwise_accuracy  ast_parse_success_rate  ast_parsed_rate  reliable
+    python         110       55    0.7455     0.7872  0.6727 0.7255    0.7441       0.7441   0.8506  0.8412             0.9091                  0.9636           1.0000      True
+typescript         114       57    0.7368     0.7077  0.8070 0.7541    0.7355       0.7355   0.8319  0.8068             0.9825                  1.0000           1.0000      True
+        go          84       42    0.7262     0.7436  0.6905 0.7160    0.7258       0.7258   0.8509  0.8001             0.9286                  0.8571           1.0000      True
+      rust          84       42    0.7738     0.9600  0.5714 0.7164    0.7641       0.7641   0.9325  0.9324             0.9762                  0.9286           1.0000      True
+      java          80       40    0.8375     0.9091  0.7500 0.8219    0.8362       0.8362   0.9256  0.9376             0.9500                  1.0000           1.0000      True
+    csharp          76       38    0.9474     0.9048  1.0000 0.9500    0.9472       0.9472   0.9432  0.9199             1.0000                  1.0000           1.0000      True
+       cpp          44       22    0.7955     0.7407  0.9091 0.8163    0.7928       0.7928   0.8099  0.7819             0.9545                  1.0000           1.0000      True

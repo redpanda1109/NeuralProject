@@ -1,0 +1,11 @@
+backbone,variant,reference,comparison,delta_accuracy,delta_macro_f1,delta_weighted_f1,verdict,macro_f1_intervals_overlap
+codet5_small,B2,B1,effect of semantic labels,0.013513513513513487,0.011901604118435327,0.012441121388753862,improved on all listed metrics,True
+codet5_small,B3,B1,effect of AST features,0.030405405405405372,0.03074340645013518,0.030582029648893783,improved on all listed metrics,True
+codet5_small,B4,B1,semantic labels + AST vs baseline,0.04729729729729726,0.047385424326037096,0.04680369785812255,improved on all listed metrics,True
+codet5_small,B4,B2,adding AST to semantic labels,0.03378378378378377,0.03548382020760177,0.03436257646936869,improved on all listed metrics,True
+codet5_small,B4,B3,adding semantic labels to AST,0.016891891891891886,0.016642017875901916,0.016221668209228768,improved on all listed metrics,True
+codebert,B2,B1,effect of semantic labels,-0.010135135135135198,-0.011347415328242016,-0.010055154694197821,no improvement on any listed metric,True
+codebert,B3,B1,effect of AST features,-0.0033783783783783994,-0.0033137903961097948,-0.0027480874625237517,no improvement on any listed metric,True
+codebert,B4,B1,semantic labels + AST vs baseline,-0.013513513513513487,-0.012582418546984275,-0.013027657049710317,no improvement on any listed metric,True
+codebert,B4,B2,adding AST to semantic labels,-0.0033783783783782884,-0.0012350032187422588,-0.0029725023555124963,no improvement on any listed metric,True
+codebert,B4,B3,adding semantic labels to AST,-0.010135135135135087,-0.00926862815087448,-0.010279569587186566,no improvement on any listed metric,True

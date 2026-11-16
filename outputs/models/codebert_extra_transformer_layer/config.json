@@ -1,0 +1,31 @@
+{
+  "pretrained_model": "microsoft/codebert-base",
+  "input": {
+    "max_len": 512,
+    "completion_max_tokens": 160
+  },
+  "pooling": "mean+max over completion tokens",
+  "experiment": "frozen CodeBERT + new Transformer layer + head",
+  "encoder": "all layers frozen (unchanged pretrained weights, eval mode)",
+  "new_layer": "torch.nn.TransformerEncoderLayer(768, 12 heads, ff 3072, gelu, post-LN)",
+  "extra_layer_config": {
+    "num_new_layers": 1,
+    "dropout": 0.1,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "batch_size": 16,
+    "grad_accumulation_steps": 2,
+    "warmup_fraction": 0.1,
+    "max_epochs": 10,
+    "patience": 3,
+    "max_grad_norm": 1.0
+  },
+  "layer_check": {
+    "trainable": 7481601,
+    "frozen": 124055040,
+    "encoder_trainable": 0,
+    "new_layer_parameters": 7087872,
+    "head_parameters": 393729
+  },
+  "checkpoint_note": "best_model.pt holds ONLY extra_layers.* and head.*; load the public CodeBERT first, then this file with strict=False."
+}

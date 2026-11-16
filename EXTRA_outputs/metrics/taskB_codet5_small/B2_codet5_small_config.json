@@ -1,0 +1,41 @@
+{
+  "experiment": "B2",
+  "title": "B2 + semantic labels",
+  "backbone": "codet5_small",
+  "pretrained_model": "Salesforce/codet5-small",
+  "task": "B",
+  "unfrozen_last_layers": 2,
+  "pairwise": false,
+  "ast": false,
+  "semantic_labels": true,
+  "seed": 42,
+  "mixed_precision": false,
+  "training": {
+    "unfreeze_last_n_layers": 2,
+    "encoder_learning_rate": 5e-05,
+    "head_learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "batch_size": 16,
+    "grad_accumulation_steps": 2,
+    "warmup_fraction": 0.1,
+    "max_epochs": 15,
+    "patience": 4,
+    "max_grad_norm": 1.0,
+    "init_head_from_frozen": false
+  },
+  "pairwise_settings": null,
+  "ast_dim": null,
+  "ast_feature_names": null,
+  "ast_parse_stats": null,
+  "semantic_encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "trainable_parameters": 6655105,
+  "frozen_parameters": 29022464,
+  "trainable_blocks": [
+    "backbone.encoder.block.4",
+    "backbone.encoder.block.5",
+    "backbone.encoder.final_layer_norm",
+    "head"
+  ],
+  "trained_in_this_session": true,
+  "initialisation": "public pretrained backbone; head: random"
+}

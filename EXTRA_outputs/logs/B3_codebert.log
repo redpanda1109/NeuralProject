@@ -1,0 +1,42 @@
+23:32:58 | ======================================================================
+23:32:58 | B3 + AST | backbone codebert | Task B | mode train
+23:32:58 |   pairwise=False  AST=True  semantic labels=False
+23:32:58 | ======================================================================
+23:32:58 |   split check passed: {'train': {'pairs': 1355, 'binary_examples': 2710, 'taskB_examples': 1355, 'taskB_categories': {'undefinedvariable': 400, 'import': 329, 'method': 322, 'parameter': 304}}, 'validation': {'pairs': 296, 'binary_examples': 592, 'taskB_examples': 296, 'taskB_categories': {'undefinedvariable': 92, 'method': 71, 'import': 68, 'parameter': 65}}, 'test': {'pairs': 296, 'binary_examples': 592, 'taskB_examples': 296, 'taskB_categories': {'undefinedvariable': 84, 'import': 79, 'method': 67, 'parameter': 66}}}
+23:32:59 |   AST features: 44 per example, standardised with TRAIN statistics
+23:33:07 |   Head initialised randomly (new Task B head).
+23:33:07 |   Encoder: RobertaModel | layers at backbone.encoder.layer | 12 layers | unfrozen: the last 4 (layers 8-11)
+23:33:07 |     encoder.layer.0    7,087,872 params  frozen
+23:33:07 |     encoder.layer.1    7,087,872 params  frozen
+23:33:07 |     encoder.layer.2    7,087,872 params  frozen
+23:33:07 |     encoder.layer.3    7,087,872 params  frozen
+23:33:07 |     encoder.layer.4    7,087,872 params  frozen
+23:33:07 |     encoder.layer.5    7,087,872 params  frozen
+23:33:07 |     encoder.layer.6    7,087,872 params  frozen
+23:33:07 |     encoder.layer.7    7,087,872 params  frozen
+23:33:07 |     encoder.layer.8    7,087,872 params  TRAINABLE
+23:33:07 |     encoder.layer.9    7,087,872 params  TRAINABLE
+23:33:07 |     encoder.layer.10   7,087,872 params  TRAINABLE
+23:33:07 |     encoder.layer.11   7,087,872 params  TRAINABLE
+23:33:07 |   Trainable parameters: 28,765,252
+23:33:07 |   Frozen parameters   : 95,703,552
+23:33:07 |   Trainable blocks    : ['backbone.encoder.layer.10', 'backbone.encoder.layer.11', 'backbone.encoder.layer.8', 'backbone.encoder.layer.9', 'head']
+23:33:07 |   Verification passed: only the final layers + head are trainable; embeddings and earlier layers are frozen.
+23:33:10 |   train     : 1355 examples
+23:33:10 |   validation: 296 examples
+23:33:10 |   test      : 296 examples
+23:33:10 |   85 batches/epoch x accumulation 2 | mixed precision: True | seed 42
+23:33:10 |   learning rates: unfrozen encoder layers=0.0, head=0.0, AST projection (new)=0.0
+23:33:30 |   epoch   1 | train loss 1.1500 | val loss 0.8367 | val acc 0.6047 | val_macro_f1 0.5368 | 19s  <- best, checkpoint saved
+23:33:51 |   epoch   2 | train loss 0.7776 | val loss 0.7027 | val acc 0.6892 | val_macro_f1 0.6529 | 19s  <- best, checkpoint saved
+23:34:17 |   epoch   3 | train loss 0.5501 | val loss 0.4250 | val acc 0.8480 | val_macro_f1 0.8466 | 20s  <- best, checkpoint saved
+23:34:39 |   epoch   4 | train loss 0.3542 | val loss 0.4377 | val acc 0.8412 | val_macro_f1 0.8379 | 21s
+23:35:05 |   epoch   5 | train loss 0.2720 | val loss 0.4118 | val acc 0.8514 | val_macro_f1 0.8559 | 21s  <- best, checkpoint saved
+23:35:33 |   epoch   6 | train loss 0.1928 | val loss 0.3708 | val acc 0.8818 | val_macro_f1 0.8827 | 22s  <- best, checkpoint saved
+23:35:57 |   epoch   7 | train loss 0.1416 | val loss 0.3841 | val acc 0.8784 | val_macro_f1 0.8792 | 23s
+23:36:24 |   epoch   8 | train loss 0.1201 | val loss 0.4612 | val acc 0.8750 | val_macro_f1 0.8774 | 22s
+23:36:49 |   epoch   9 | train loss 0.0895 | val loss 0.4564 | val acc 0.8784 | val_macro_f1 0.8800 | 22s
+23:37:12 |   epoch  10 | train loss 0.0867 | val loss 0.4161 | val acc 0.8919 | val_macro_f1 0.8916 | 22s
+23:37:13 |   Early stopping: no validation improvement for 4 epochs.
+23:37:14 |   Loaded best checkpoint from epoch 6 (val loss 0.3708).
+23:37:21 |   Saved: /content/drive/MyDrive/NeuralProject/EXTRA_outputs/metrics/taskB_codebert/B3_codebert_metrics.json

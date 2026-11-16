@@ -1,0 +1,71 @@
+backbone,variant,reference,comparison,language,B1_macro_f1,B2_macro_f1,delta,n_examples,reliable,B3_macro_f1,B4_macro_f1
+codet5_small,B2,B1,effect of semantic labels,python,0.8854166666666666,0.8854166666666666,0.0,55,True,,
+codet5_small,B2,B1,effect of semantic labels,typescript,0.7154490936350006,0.7282851557045105,0.012836062069509824,57,True,,
+codet5_small,B2,B1,effect of semantic labels,go,0.8379142300194933,0.8404761904761904,0.002561960456697099,42,True,,
+codet5_small,B2,B1,effect of semantic labels,rust,0.956439393939394,0.978095238095238,0.021655844155843984,42,True,,
+codet5_small,B2,B1,effect of semantic labels,java,0.8675213675213675,0.909186950642326,0.04166558312095847,40,True,,
+codet5_small,B2,B1,effect of semantic labels,csharp,0.8750490196078431,0.8475,-0.02754901960784306,38,True,,
+codet5_small,B2,B1,effect of semantic labels,cpp,0.8481518481518482,0.8814102564102565,0.03325840825840831,22,False,,
+codet5_small,B3,B1,effect of AST features,python,0.8854166666666666,,0.037047101449275366,55,True,0.922463768115942,
+codet5_small,B3,B1,effect of AST features,typescript,0.7154490936350006,,0.12145566826976129,57,True,0.8369047619047619,
+codet5_small,B3,B1,effect of AST features,go,0.8379142300194933,,0.046371484266221064,42,True,0.8842857142857143,
+codet5_small,B3,B1,effect of AST features,rust,0.956439393939394,,0.0,42,True,0.956439393939394,
+codet5_small,B3,B1,effect of AST features,java,0.8675213675213675,,0.0,40,True,0.8675213675213675,
+codet5_small,B3,B1,effect of AST features,csharp,0.8750490196078431,,0.0,38,True,0.8750490196078431,
+codet5_small,B3,B1,effect of AST features,cpp,0.8481518481518482,,0.0,22,False,0.8481518481518482,
+codet5_small,B4,B1,semantic labels + AST vs baseline,python,0.8854166666666666,,0.04109126984126976,55,True,,0.9265079365079364
+codet5_small,B4,B1,semantic labels + AST vs baseline,typescript,0.7154490936350006,,0.12669097876822955,57,True,,0.8421400724032302
+codet5_small,B4,B1,semantic labels + AST vs baseline,go,0.8379142300194933,,0.04830824315950166,42,True,,0.8862224731789949
+codet5_small,B4,B1,semantic labels + AST vs baseline,rust,0.956439393939394,,0.021655844155843984,42,True,,0.978095238095238
+codet5_small,B4,B1,semantic labels + AST vs baseline,java,0.8675213675213675,,0.014116563513115188,40,True,,0.8816379310344827
+codet5_small,B4,B1,semantic labels + AST vs baseline,csharp,0.8750490196078431,,0.0244702111613877,38,True,,0.8995192307692308
+codet5_small,B4,B1,semantic labels + AST vs baseline,cpp,0.8481518481518482,,0.07446719946719937,22,False,,0.9226190476190476
+codet5_small,B4,B2,adding AST to semantic labels,python,,0.8854166666666666,0.04109126984126976,55,True,,0.9265079365079364
+codet5_small,B4,B2,adding AST to semantic labels,typescript,,0.7282851557045105,0.11385491669871972,57,True,,0.8421400724032302
+codet5_small,B4,B2,adding AST to semantic labels,go,,0.8404761904761904,0.045746282702804564,42,True,,0.8862224731789949
+codet5_small,B4,B2,adding AST to semantic labels,rust,,0.978095238095238,0.0,42,True,,0.978095238095238
+codet5_small,B4,B2,adding AST to semantic labels,java,,0.909186950642326,-0.027549019607843284,40,True,,0.8816379310344827
+codet5_small,B4,B2,adding AST to semantic labels,csharp,,0.8475,0.05201923076923076,38,True,,0.8995192307692308
+codet5_small,B4,B2,adding AST to semantic labels,cpp,,0.8814102564102565,0.04120879120879106,22,False,,0.9226190476190476
+codet5_small,B4,B3,adding semantic labels to AST,python,,,0.004044168391994396,55,True,0.922463768115942,0.9265079365079364
+codet5_small,B4,B3,adding semantic labels to AST,typescript,,,0.00523531049846826,57,True,0.8369047619047619,0.8421400724032302
+codet5_small,B4,B3,adding semantic labels to AST,go,,,0.001936758893280599,42,True,0.8842857142857143,0.8862224731789949
+codet5_small,B4,B3,adding semantic labels to AST,rust,,,0.021655844155843984,42,True,0.956439393939394,0.978095238095238
+codet5_small,B4,B3,adding semantic labels to AST,java,,,0.014116563513115188,40,True,0.8675213675213675,0.8816379310344827
+codet5_small,B4,B3,adding semantic labels to AST,csharp,,,0.0244702111613877,38,True,0.8750490196078431,0.8995192307692308
+codet5_small,B4,B3,adding semantic labels to AST,cpp,,,0.07446719946719937,22,False,0.8481518481518482,0.9226190476190476
+codebert,B2,B1,effect of semantic labels,python,0.8775,0.8487394957983192,-0.028760504201680748,55,True,,
+codebert,B2,B1,effect of semantic labels,typescript,0.8557183557183557,0.855982905982906,0.0002645502645503006,57,True,,
+codebert,B2,B1,effect of semantic labels,go,0.9115384615384616,0.8625409678041257,-0.04899749373433593,42,True,,
+codebert,B2,B1,effect of semantic labels,rust,0.956403162055336,0.9147727272727272,-0.04163043478260886,42,True,,
+codebert,B2,B1,effect of semantic labels,java,0.8607563025210084,0.884920634920635,0.024164332399626565,40,True,,
+codebert,B2,B1,effect of semantic labels,csharp,0.8987499999999999,0.8987499999999999,0.0,38,True,,
+codebert,B2,B1,effect of semantic labels,cpp,0.9615384615384616,0.9615384615384616,0.0,22,False,,
+codebert,B3,B1,effect of AST features,python,0.8775,,0.028750000000000053,55,True,0.90625,
+codebert,B3,B1,effect of AST features,typescript,0.8557183557183557,,0.0022486772486772777,57,True,0.857967032967033,
+codebert,B3,B1,effect of AST features,go,0.9115384615384616,,0.021556776556776347,42,True,0.933095238095238,
+codebert,B3,B1,effect of AST features,rust,0.956403162055336,,-0.04154808959156808,42,True,0.914855072463768,
+codebert,B3,B1,effect of AST features,java,0.8607563025210084,,0.02042501616031034,40,True,0.8811813186813188,
+codebert,B3,B1,effect of AST features,csharp,0.8987499999999999,,0.0,38,True,0.8987499999999999,
+codebert,B3,B1,effect of AST features,cpp,0.9615384615384616,,-0.082967032967033,22,False,0.8785714285714286,
+codebert,B4,B1,semantic labels + AST vs baseline,python,0.8775,,0.028750000000000053,55,True,,0.90625
+codebert,B4,B1,semantic labels + AST vs baseline,typescript,0.8557183557183557,,-0.01772552417713713,57,True,,0.8379928315412186
+codebert,B4,B1,semantic labels + AST vs baseline,go,0.9115384615384616,,-0.023659673659673697,42,True,,0.8878787878787879
+codebert,B4,B1,semantic labels + AST vs baseline,rust,0.956403162055336,,-0.04154808959156808,42,True,,0.914855072463768
+codebert,B4,B1,semantic labels + AST vs baseline,java,0.8607563025210084,,0.02591036414565817,40,True,,0.8866666666666666
+codebert,B4,B1,semantic labels + AST vs baseline,csharp,0.8987499999999999,,0.0,38,True,,0.8987499999999999
+codebert,B4,B1,semantic labels + AST vs baseline,cpp,0.9615384615384616,,-0.082967032967033,22,False,,0.8785714285714286
+codebert,B4,B2,adding AST to semantic labels,python,,0.8487394957983192,0.0575105042016808,55,True,,0.90625
+codebert,B4,B2,adding AST to semantic labels,typescript,,0.855982905982906,-0.01799007444168743,57,True,,0.8379928315412186
+codebert,B4,B2,adding AST to semantic labels,go,,0.8625409678041257,0.025337820074662232,42,True,,0.8878787878787879
+codebert,B4,B2,adding AST to semantic labels,rust,,0.9147727272727272,8.234519104077798e-05,42,True,,0.914855072463768
+codebert,B4,B2,adding AST to semantic labels,java,,0.884920634920635,0.0017460317460316066,40,True,,0.8866666666666666
+codebert,B4,B2,adding AST to semantic labels,csharp,,0.8987499999999999,0.0,38,True,,0.8987499999999999
+codebert,B4,B2,adding AST to semantic labels,cpp,,0.9615384615384616,-0.082967032967033,22,False,,0.8785714285714286
+codebert,B4,B3,adding semantic labels to AST,python,,,0.0,55,True,0.90625,0.90625
+codebert,B4,B3,adding semantic labels to AST,typescript,,,-0.01997420142581441,57,True,0.857967032967033,0.8379928315412186
+codebert,B4,B3,adding semantic labels to AST,go,,,-0.045216450216450044,42,True,0.933095238095238,0.8878787878787879
+codebert,B4,B3,adding semantic labels to AST,rust,,,0.0,42,True,0.914855072463768,0.914855072463768
+codebert,B4,B3,adding semantic labels to AST,java,,,0.005485347985347833,40,True,0.8811813186813188,0.8866666666666666
+codebert,B4,B3,adding semantic labels to AST,csharp,,,0.0,38,True,0.8987499999999999,0.8987499999999999
+codebert,B4,B3,adding semantic labels to AST,cpp,,,0.0,22,False,0.8785714285714286,0.8785714285714286

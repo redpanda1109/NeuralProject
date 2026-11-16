@@ -1,0 +1,50 @@
+{
+  "splits": {
+    "train": {
+      "pairs": 1355,
+      "binary_examples": 2710,
+      "taskB_examples": 1355,
+      "taskB_categories": {
+        "undefinedvariable": 400,
+        "import": 329,
+        "method": 322,
+        "parameter": 304
+      }
+    },
+    "validation": {
+      "pairs": 296,
+      "binary_examples": 592,
+      "taskB_examples": 296,
+      "taskB_categories": {
+        "undefinedvariable": 92,
+        "method": 71,
+        "import": 68,
+        "parameter": 65
+      }
+    },
+    "test": {
+      "pairs": 296,
+      "binary_examples": 592,
+      "taskB_examples": 296,
+      "taskB_categories": {
+        "undefinedvariable": 84,
+        "import": 79,
+        "method": 67,
+        "parameter": 66
+      }
+    }
+  },
+  "languages": [
+    "python",
+    "typescript",
+    "go",
+    "rust",
+    "java",
+    "csharp",
+    "cpp"
+  ],
+  "missing_languages": [],
+  "unexpected_languages": [],
+  "outputs_dir_untouched": "/content/drive/MyDrive/NeuralProject/outputs",
+  "extra_outputs_dir": "/content/drive/MyDrive/NeuralProject/EXTRA_outputs"
+}

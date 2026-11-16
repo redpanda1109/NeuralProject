@@ -1,0 +1,97 @@
+{
+  "validation": {
+    "accuracy": 0.8716216216216216,
+    "macro_precision": 0.8768601190476191,
+    "macro_recall": 0.8762853879127609,
+    "macro_f1": 0.8740997749437359,
+    "weighted_f1": 0.8734291681028366,
+    "per_class": {
+      "undefinedvariable": {
+        "precision": 0.9375,
+        "recall": 0.8152173913043478,
+        "f1": 0.872093023255814,
+        "support": 92
+      },
+      "import": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 68
+      },
+      "method": {
+        "precision": 0.7261904761904762,
+        "recall": 0.8591549295774648,
+        "f1": 0.7870967741935484,
+        "support": 71
+      },
+      "parameter": {
+        "precision": 0.84375,
+        "recall": 0.8307692307692308,
+        "f1": 0.8372093023255814,
+        "support": 65
+      }
+    }
+  },
+  "test": {
+    "accuracy": 0.8648648648648649,
+    "macro_precision": 0.8649409661786495,
+    "macro_recall": 0.866963881889255,
+    "macro_f1": 0.8615760782982006,
+    "weighted_f1": 0.8647189238308843,
+    "per_class": {
+      "undefinedvariable": {
+        "precision": 0.9393939393939394,
+        "recall": 0.7380952380952381,
+        "f1": 0.8266666666666667,
+        "support": 84
+      },
+      "import": {
+        "precision": 0.9753086419753086,
+        "recall": 1.0,
+        "f1": 0.9875,
+        "support": 79
+      },
+      "method": {
+        "precision": 0.7368421052631579,
+        "recall": 0.835820895522388,
+        "f1": 0.7832167832167832,
+        "support": 67
+      },
+      "parameter": {
+        "precision": 0.8082191780821918,
+        "recall": 0.8939393939393939,
+        "f1": 0.8489208633093526,
+        "support": 66
+      }
+    },
+    "macro_f1_ci_low": 0.8210944493326218,
+    "macro_f1_ci_high": 0.8969321466456084,
+    "confusion_matrix": [
+      [
+        62,
+        1,
+        15,
+        6
+      ],
+      [
+        0,
+        79,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        56,
+        8
+      ],
+      [
+        2,
+        0,
+        5,
+        59
+      ]
+    ]
+  },
+  "best_epoch": 6
+}

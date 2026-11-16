@@ -1,0 +1,213 @@
+{
+  "experiment": "A3",
+  "title": "A3 + AST - CodeT5-small (last 2 layers)",
+  "backbone": "codet5_small",
+  "task": "A",
+  "split": "test",
+  "n_examples": 592,
+  "predictions_file": "/content/drive/MyDrive/NeuralProject/EXTRA_outputs/metrics/taskA_codet5_small/A3_codet5_small_predictions_test.csv",
+  "class_order": [
+    "correct",
+    "hallucinated"
+  ],
+  "metrics": {
+    "accuracy": 0.785472972972973,
+    "precision": 0.7964912280701755,
+    "recall": 0.7668918918918919,
+    "f1": 0.7814113597246127,
+    "macro_f1": 0.7853988805256562,
+    "roc_auc": 0.8740755113221329,
+    "pr_auc": 0.8495246671867104,
+    "weighted_f1": 0.7853988805256562,
+    "pairwise_accuracy": 0.9459459459459459,
+    "pairwise_accuracy_logits": 0.9459459459459459,
+    "recall_by_category": {
+      "import": 0.6455696202531646,
+      "method": 0.7014925373134329,
+      "parameter": 0.8181818181818182,
+      "undefinedvariable": 0.8928571428571429
+    },
+    "f1_ci_low": 0.7487348121243568,
+    "f1_ci_high": 0.8114552258334642,
+    "confusion_matrix": [
+      [
+        238,
+        58
+      ],
+      [
+        69,
+        227
+      ]
+    ]
+  },
+  "classification_report": {
+    "correct": {
+      "precision": 0.7752442996742671,
+      "recall": 0.8040540540540541,
+      "f1-score": 0.7893864013266998,
+      "support": 296.0
+    },
+    "hallucinated": {
+      "precision": 0.7964912280701755,
+      "recall": 0.7668918918918919,
+      "f1-score": 0.7814113597246127,
+      "support": 296.0
+    },
+    "accuracy": 0.785472972972973,
+    "macro avg": {
+      "precision": 0.7858677638722213,
+      "recall": 0.785472972972973,
+      "f1-score": 0.7853988805256562,
+      "support": 592.0
+    },
+    "weighted avg": {
+      "precision": 0.7858677638722213,
+      "recall": 0.785472972972973,
+      "f1-score": 0.7853988805256562,
+      "support": 592.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "correct",
+      "hallucinated"
+    ],
+    "rows_true_columns_predicted": [
+      [
+        238,
+        58
+      ],
+      [
+        69,
+        227
+      ]
+    ]
+  },
+  "per_language": [
+    {
+      "language": "python",
+      "n_examples": 110,
+      "n_pairs": 55,
+      "accuracy": 0.7454545454545455,
+      "precision": 0.7454545454545455,
+      "recall": 0.7454545454545455,
+      "f1": 0.7454545454545455,
+      "macro_f1": 0.7454545454545455,
+      "weighted_f1": 0.7454545454545455,
+      "roc_auc": 0.8409917355371901,
+      "pr_auc": 0.83208284466079,
+      "pairwise_accuracy": 0.8909090909090909,
+      "ast_parse_success_rate": 0.9636363636363636,
+      "ast_parsed_rate": 1.0,
+      "reliable": true
+    },
+    {
+      "language": "typescript",
+      "n_examples": 114,
+      "n_pairs": 57,
+      "accuracy": 0.7543859649122807,
+      "precision": 0.7164179104477612,
+      "recall": 0.8421052631578947,
+      "f1": 0.7741935483870968,
+      "macro_f1": 0.7524813895781637,
+      "weighted_f1": 0.7524813895781638,
+      "roc_auc": 0.8344105878731918,
+      "pr_auc": 0.8111049096120966,
+      "pairwise_accuracy": 0.9824561403508771,
+      "ast_parse_success_rate": 1.0,
+      "ast_parsed_rate": 1.0,
+      "reliable": true
+    },
+    {
+      "language": "go",
+      "n_examples": 84,
+      "n_pairs": 42,
+      "accuracy": 0.7261904761904762,
+      "precision": 0.7435897435897436,
+      "recall": 0.6904761904761905,
+      "f1": 0.7160493827160493,
+      "macro_f1": 0.7258407833120477,
+      "weighted_f1": 0.7258407833120476,
+      "roc_auc": 0.8594104308390023,
+      "pr_auc": 0.8527644520583836,
+      "pairwise_accuracy": 0.9285714285714286,
+      "ast_parse_success_rate": 0.8571428571428571,
+      "ast_parsed_rate": 1.0,
+      "reliable": true
+    },
+    {
+      "language": "rust",
+      "n_examples": 84,
+      "n_pairs": 42,
+      "accuracy": 0.7619047619047619,
+      "precision": 0.9583333333333334,
+      "recall": 0.5476190476190477,
+      "f1": 0.696969696969697,
+      "macro_f1": 0.750445632798574,
+      "weighted_f1": 0.750445632798574,
+      "roc_auc": 0.9195011337868481,
+      "pr_auc": 0.9213360735353585,
+      "pairwise_accuracy": 0.9523809523809523,
+      "ast_parse_success_rate": 0.9285714285714286,
+      "ast_parsed_rate": 1.0,
+      "reliable": true
+    },
+    {
+      "language": "java",
+      "n_examples": 80,
+      "n_pairs": 40,
+      "accuracy": 0.8375,
+      "precision": 0.9090909090909091,
+      "recall": 0.75,
+      "f1": 0.821917808219178,
+      "macro_f1": 0.836246260431428,
+      "weighted_f1": 0.8362462604314281,
+      "roc_auc": 0.92375,
+      "pr_auc": 0.9374114287748173,
+      "pairwise_accuracy": 0.95,
+      "ast_parse_success_rate": 1.0,
+      "ast_parsed_rate": 1.0,
+      "reliable": true
+    },
+    {
+      "language": "csharp",
+      "n_examples": 76,
+      "n_pairs": 38,
+      "accuracy": 0.9078947368421053,
+      "precision": 0.8974358974358975,
+      "recall": 0.9210526315789473,
+      "f1": 0.9090909090909091,
+      "macro_f1": 0.9078787878787878,
+      "weighted_f1": 0.9078787878787878,
+      "roc_auc": 0.9425207756232687,
+      "pr_auc": 0.919220606789378,
+      "pairwise_accuracy": 1.0,
+      "ast_parse_success_rate": 1.0,
+      "ast_parsed_rate": 1.0,
+      "reliable": true
+    },
+    {
+      "language": "cpp",
+      "n_examples": 44,
+      "n_pairs": 22,
+      "accuracy": 0.8181818181818182,
+      "precision": 0.75,
+      "recall": 0.9545454545454546,
+      "f1": 0.84,
+      "macro_f1": 0.8147368421052632,
+      "weighted_f1": 0.8147368421052632,
+      "roc_auc": 0.8181818181818181,
+      "pr_auc": 0.7891173263351408,
+      "pairwise_accuracy": 0.9090909090909091,
+      "ast_parse_success_rate": 1.0,
+      "ast_parsed_rate": 1.0,
+      "reliable": true
+    }
+  ],
+  "per_language_per_class": null,
+  "reliability_thresholds": {
+    "min_language_examples": 30,
+    "min_class_support": 10
+  },
+  "ast_parse_rates": "from the current AST cache"
+}

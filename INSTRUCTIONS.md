@@ -1,3 +1,6 @@
+Resume this session with:
+claude --resume d3bf8642-128e-4547-a2e4-cd527cfc9c17
+
 # How to run NeuralProject — step by step
 
 > **Working directory:** every command below must be run from the **project root**,

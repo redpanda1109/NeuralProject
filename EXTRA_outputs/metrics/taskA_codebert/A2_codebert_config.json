@@ -1,0 +1,46 @@
+{
+  "experiment": "A2",
+  "title": "A2 + pairwise",
+  "backbone": "codebert",
+  "pretrained_model": "microsoft/codebert-base",
+  "task": "A",
+  "unfrozen_last_layers": 4,
+  "pairwise": true,
+  "ast": false,
+  "semantic_labels": false,
+  "seed": 42,
+  "mixed_precision": true,
+  "training": {
+    "unfreeze_last_n_layers": 2,
+    "encoder_learning_rate": 2e-05,
+    "head_learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "batch_size": 16,
+    "grad_accumulation_steps": 2,
+    "warmup_fraction": 0.1,
+    "max_epochs": 10,
+    "patience": 3,
+    "max_grad_norm": 1.0,
+    "init_head_from_frozen": true
+  },
+  "pairwise_settings": {
+    "margin": 1.0,
+    "lambda": 1.0,
+    "pairs_per_batch": 8
+  },
+  "ast_dim": null,
+  "ast_feature_names": null,
+  "ast_parse_stats": null,
+  "semantic_encoder": null,
+  "trainable_parameters": 28745217,
+  "frozen_parameters": 95703552,
+  "trainable_blocks": [
+    "backbone.encoder.layer.10",
+    "backbone.encoder.layer.11",
+    "backbone.encoder.layer.8",
+    "backbone.encoder.layer.9",
+    "head"
+  ],
+  "trained_in_this_session": true,
+  "initialisation": "public pretrained backbone; head: Phase-4 frozen head (function-preserving, as the A1 baseline)"
+}

@@ -1,0 +1,2 @@
+# Large model checkpoints stay on Drive / local disk, not on GitHub
+models/
